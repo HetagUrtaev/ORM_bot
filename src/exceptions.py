@@ -12,5 +12,5 @@ class PhoneAPIError(BookingException):
 class BinAPIError(BookingException):
     detail = "Невозможно получить данные бин карты с сайта"
 
-
-
+class ImeiValidationError(Exception):
+    detail = "Ошибка некорректного формата или длины IMEI."

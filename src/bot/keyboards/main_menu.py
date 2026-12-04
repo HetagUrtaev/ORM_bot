@@ -18,6 +18,12 @@ def get_main_menu_keyboard() -> InlineKeyboardMarkup:
             text="📱 Узнать регион по номеру",
             callback_data="phone_region",
         ),
+        ],
+        [
+            InlineKeyboardButton(
+                text="📱 Узнать аппарат по имей",
+                callback_data="phone_imei",
+            ),
         ]
     ]
     return InlineKeyboardMarkup(inline_keyboard=keyboard)

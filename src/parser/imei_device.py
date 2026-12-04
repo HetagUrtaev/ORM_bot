@@ -1,7 +1,7 @@
 import aiohttp
 import  asyncio
 
-
+# Пробник
 url = "https://alpha.imeicheck.com/api/php-api/create?"
 API_KEY = '0XiJt-y216G-qqHwm-pmOGN-EX76k-P4xkx'
 SERVICE_ID = 11
